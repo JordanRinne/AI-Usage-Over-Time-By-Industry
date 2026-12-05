@@ -1,0 +1,17 @@
+industry,fred_series_ids,source_urls,calculation
+Total private,USPRIV,https://fred.stlouisfed.org/series/USPRIV,direct series
+Construction,USCONS,https://fred.stlouisfed.org/series/USCONS,direct series
+Wholesale trade,USWTRADE,https://fred.stlouisfed.org/series/USWTRADE,direct series
+Retail trade,USTRADE,https://fred.stlouisfed.org/series/USTRADE,direct series
+Information,USINFO,https://fred.stlouisfed.org/series/USINFO,direct series
+Finance and insurance,CES5552000001,https://fred.stlouisfed.org/series/CES5552000001,direct series
+Real estate and rental and leasing,CES5553000001,https://fred.stlouisfed.org/series/CES5553000001,direct series
+Health care and social assistance,CES6562000001,https://fred.stlouisfed.org/series/CES6562000001,direct series
+"Arts, entertainment, and recreation",CES7071000001,https://fred.stlouisfed.org/series/CES7071000001,direct series
+Accommodation and food services,CES7072000001,https://fred.stlouisfed.org/series/CES7072000001,direct series
+Other services,USSERV,https://fred.stlouisfed.org/series/USSERV,direct series
+Manufacturing,MANEMP,https://fred.stlouisfed.org/series/MANEMP,direct series
+Private educational services,CES6561000001,https://fred.stlouisfed.org/series/CES6561000001,direct series
+Mining and logging,USMINE,https://fred.stlouisfed.org/series/USMINE,direct series
+"Transportation, warehousing, and utilities",CES4300000001 + CES4422000001,https://fred.stlouisfed.org/series/CES4300000001 ; https://fred.stlouisfed.org/series/CES4422000001,sum of components
+Professional and business services,USPBS,https://fred.stlouisfed.org/series/USPBS,direct series

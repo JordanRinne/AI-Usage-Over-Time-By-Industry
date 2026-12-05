@@ -1,0 +1,193 @@
+quarter,industry,employment_thousands,employment_growth_pct
+2023 Q4,Total private,133672.0,0.246732
+2024 Q1,Total private,134029.6667,0.26757
+2024 Q2,Total private,134289.0,0.19349
+2024 Q3,Total private,134377.3333,0.065779
+2024 Q4,Total private,134607.0,0.170912
+2025 Q1,Total private,134760.0,0.113664
+2025 Q2,Total private,134915.3333,0.115267
+2025 Q3,Total private,134966.3333,0.037801
+2025 Q4,Total private,135063.6667,0.072117
+2026 Q1,Total private,135231.6667,0.124386
+2026 Q2,Total private,135516.3333,0.210503
+2026 Q3,Total private,135683.6667,0.123478
+2023 Q4,Construction,8089.3333,0.651155
+2024 Q1,Construction,8139.6667,0.622219
+2024 Q2,Construction,8180.6667,0.503706
+2024 Q3,Construction,8232.6667,0.635645
+2024 Q4,Construction,8268.3333,0.433233
+2025 Q1,Construction,8268.0,-0.004031
+2025 Q2,Construction,8269.0,0.012095
+2025 Q3,Construction,8251.6667,-0.209618
+2025 Q4,Construction,8264.6667,0.157544
+2026 Q1,Construction,8308.0,0.52432
+2026 Q2,Construction,8316.3333,0.100305
+2026 Q3,Construction,8353.0,0.440899
+2023 Q4,Wholesale trade,6130.8333,0.203758
+2024 Q1,Wholesale trade,6124.5667,-0.102216
+2024 Q2,Wholesale trade,6116.1667,-0.137153
+2024 Q3,Wholesale trade,6105.3333,-0.177126
+2024 Q4,Wholesale trade,6092.1333,-0.216204
+2025 Q1,Wholesale trade,6070.4,-0.356744
+2025 Q2,Wholesale trade,6063.9667,-0.105979
+2025 Q3,Wholesale trade,6048.8,-0.250111
+2025 Q4,Wholesale trade,6048.4333,-0.006062
+2026 Q1,Wholesale trade,6049.6333,0.01984
+2026 Q2,Wholesale trade,6055.1,0.090364
+2026 Q3,Wholesale trade,6070.3333,0.251579
+2023 Q4,Retail trade,15535.3667,0.008798
+2024 Q1,Retail trade,15527.2667,-0.052139
+2024 Q2,Retail trade,15522.3667,-0.031557
+2024 Q3,Retail trade,15465.3,-0.367642
+2024 Q4,Retail trade,15440.7667,-0.158635
+2025 Q1,Retail trade,15452.8667,0.078364
+2025 Q2,Retail trade,15442.3667,-0.067949
+2025 Q3,Retail trade,15441.3,-0.006907
+2025 Q4,Retail trade,15429.5333,-0.076203
+2026 Q1,Retail trade,15429.2,-0.00216
+2026 Q2,Retail trade,15465.5333,0.235484
+2026 Q3,Retail trade,15482.0,0.106473
+2023 Q4,Information,2958.6667,-0.904321
+2024 Q1,Information,2957.3333,-0.045065
+2024 Q2,Information,2933.3333,-0.811542
+2024 Q3,Information,2909.6667,-0.806818
+2024 Q4,Information,2889.0,-0.710276
+2025 Q1,Information,2873.3333,-0.542287
+2025 Q2,Information,2864.0,-0.324826
+2025 Q3,Information,2860.0,-0.139665
+2025 Q4,Information,2847.6667,-0.431235
+2026 Q1,Information,2800.0,-1.673885
+2026 Q2,Information,2777.3333,-0.809524
+2026 Q3,Information,2749.6667,-0.996159
+2023 Q4,Finance and insurance,6706.9667,-0.293852
+2024 Q1,Finance and insurance,6690.4667,-0.246013
+2024 Q2,Finance and insurance,6698.8,0.124555
+2024 Q3,Finance and insurance,6708.4,0.143309
+2024 Q4,Finance and insurance,6716.4667,0.120247
+2025 Q1,Finance and insurance,6738.2333,0.324079
+2025 Q2,Finance and insurance,6742.2667,0.059857
+2025 Q3,Finance and insurance,6739.5333,-0.04054
+2025 Q4,Finance and insurance,6735.7667,-0.055889
+2026 Q1,Finance and insurance,6702.0333,-0.500809
+2026 Q2,Finance and insurance,6674.3,-0.413805
+2026 Q3,Finance and insurance,6650.5667,-0.355593
+2023 Q4,Real estate and rental and leasing,2468.5,0.192118
+2024 Q1,Real estate and rental and leasing,2464.4667,-0.163392
+2024 Q2,Real estate and rental and leasing,2451.1333,-0.541023
+2024 Q3,Real estate and rental and leasing,2451.2333,0.00408
+2024 Q4,Real estate and rental and leasing,2455.3333,0.167263
+2025 Q1,Real estate and rental and leasing,2457.6667,0.095031
+2025 Q2,Real estate and rental and leasing,2464.4667,0.276685
+2025 Q3,Real estate and rental and leasing,2453.0667,-0.462575
+2025 Q4,Real estate and rental and leasing,2449.1667,-0.158985
+2026 Q1,Real estate and rental and leasing,2440.5333,-0.352501
+2026 Q2,Real estate and rental and leasing,2439.1,-0.05873
+2026 Q3,Real estate and rental and leasing,2439.0,-0.0041
+2023 Q4,Health care and social assistance,21934.4333,1.212489
+2024 Q1,Health care and social assistance,22187.8,1.155109
+2024 Q2,Health care and social assistance,22425.8333,1.072812
+2024 Q3,Health care and social assistance,22600.7333,0.779904
+2024 Q4,Health care and social assistance,22829.2667,1.011177
+2025 Q1,Health care and social assistance,23014.9,0.813138
+2025 Q2,Health care and social assistance,23215.5,0.871609
+2025 Q3,Health care and social assistance,23393.7333,0.767734
+2025 Q4,Health care and social assistance,23539.6667,0.623814
+2026 Q1,Health care and social assistance,23705.0333,0.702502
+2026 Q2,Health care and social assistance,23849.8667,0.610981
+2026 Q3,Health care and social assistance,23923.2667,0.307759
+2023 Q4,"Arts, entertainment, and recreation",2559.9,1.645181
+2024 Q1,"Arts, entertainment, and recreation",2594.4667,1.350313
+2024 Q2,"Arts, entertainment, and recreation",2611.7667,0.666804
+2024 Q3,"Arts, entertainment, and recreation",2624.9667,0.505405
+2024 Q4,"Arts, entertainment, and recreation",2643.2667,0.697152
+2025 Q1,"Arts, entertainment, and recreation",2660.6667,0.658276
+2025 Q2,"Arts, entertainment, and recreation",2679.3667,0.702831
+2025 Q3,"Arts, entertainment, and recreation",2699.5333,0.752665
+2025 Q4,"Arts, entertainment, and recreation",2680.6333,-0.700121
+2026 Q1,"Arts, entertainment, and recreation",2680.6333,0.0
+2026 Q2,"Arts, entertainment, and recreation",2681.3,0.02487
+2026 Q3,"Arts, entertainment, and recreation",2663.1333,-0.677532
+2023 Q4,Accommodation and food services,14135.9667,0.126315
+2024 Q1,Accommodation and food services,14152.1,0.11413
+2024 Q2,Accommodation and food services,14133.9667,-0.128132
+2024 Q3,Accommodation and food services,14132.8,-0.008254
+2024 Q4,Accommodation and food services,14184.5667,0.366287
+2025 Q1,Accommodation and food services,14156.5,-0.197868
+2025 Q2,Accommodation and food services,14157.7667,0.008948
+2025 Q3,Accommodation and food services,14175.1667,0.122901
+2025 Q4,Accommodation and food services,14268.0333,0.655136
+2026 Q1,Accommodation and food services,14279.3333,0.079198
+2026 Q2,Accommodation and food services,14300.5,0.148233
+2026 Q3,Accommodation and food services,14287.1,-0.093703
+2023 Q4,Other services,5901.3333,0.573766
+2024 Q1,Other services,5930.0,0.485766
+2024 Q2,Other services,5952.6667,0.382237
+2024 Q3,Other services,5959.0,0.106395
+2024 Q4,Other services,5967.3333,0.139844
+2025 Q1,Other services,5979.6667,0.206681
+2025 Q2,Other services,5988.3333,0.144936
+2025 Q3,Other services,6000.6667,0.205956
+2025 Q4,Other services,6012.3333,0.194423
+2026 Q1,Other services,6025.3333,0.216222
+2026 Q2,Other services,6028.0,0.044258
+2026 Q3,Other services,6035.0,0.116125
+2023 Q4,Manufacturing,12856.0,-0.069957
+2024 Q1,Manufacturing,12854.3333,-0.012964
+2024 Q2,Manufacturing,12824.0,-0.235977
+2024 Q3,Manufacturing,12778.6667,-0.353504
+2024 Q4,Manufacturing,12700.3333,-0.613001
+2025 Q1,Manufacturing,12670.0,-0.238839
+2025 Q2,Manufacturing,12649.6667,-0.160484
+2025 Q3,Manufacturing,12617.3333,-0.255606
+2025 Q4,Manufacturing,12592.0,-0.200782
+2026 Q1,Manufacturing,12587.6667,-0.034413
+2026 Q2,Manufacturing,12600.0,0.09798
+2026 Q3,Manufacturing,12647.0,0.373016
+2023 Q4,Private educational services,3906.3333,0.977985
+2024 Q1,Private educational services,3941.7667,0.907074
+2024 Q2,Private educational services,3964.2667,0.57081
+2024 Q3,Private educational services,3992.0333,0.700424
+2024 Q4,Private educational services,4038.0333,1.152295
+2025 Q1,Private educational services,4052.1,0.348354
+2025 Q2,Private educational services,4056.6333,0.111876
+2025 Q3,Private educational services,4051.5,-0.126542
+2025 Q4,Private educational services,4043.2667,-0.203217
+2026 Q1,Private educational services,4040.2333,-0.075022
+2026 Q2,Private educational services,4041.5667,0.033001
+2026 Q3,Private educational services,4051.9,0.255676
+2023 Q4,Mining and logging,637.6667,-0.571726
+2024 Q1,Mining and logging,634.0,-0.575013
+2024 Q2,Mining and logging,624.0,-1.577287
+2024 Q3,Mining and logging,621.3333,-0.42735
+2024 Q4,Mining and logging,622.6667,0.214592
+2025 Q1,Mining and logging,621.3333,-0.214133
+2025 Q2,Mining and logging,618.6667,-0.429185
+2025 Q3,Mining and logging,607.3333,-1.831897
+2025 Q4,Mining and logging,605.0,-0.384193
+2026 Q1,Mining and logging,602.3333,-0.440771
+2026 Q2,Mining and logging,609.3333,1.162147
+2026 Q3,Mining and logging,606.6667,-0.437637
+2023 Q4,"Transportation, warehousing, and utilities",7177.4333,0.197768
+2024 Q1,"Transportation, warehousing, and utilities",7179.3333,0.026472
+2024 Q2,"Transportation, warehousing, and utilities",7231.8667,0.73173
+2024 Q3,"Transportation, warehousing, and utilities",7243.9667,0.167315
+2024 Q4,"Transportation, warehousing, and utilities",7253.9,0.137126
+2025 Q1,"Transportation, warehousing, and utilities",7273.9667,0.276633
+2025 Q2,"Transportation, warehousing, and utilities",7256.4667,-0.240584
+2025 Q3,"Transportation, warehousing, and utilities",7247.0333,-0.129999
+2025 Q4,"Transportation, warehousing, and utilities",7181.6333,-0.902438
+2026 Q1,"Transportation, warehousing, and utilities",7161.6333,-0.278488
+2026 Q2,"Transportation, warehousing, and utilities",7201.5,0.55667
+2026 Q3,"Transportation, warehousing, and utilities",7213.1667,0.162003
+2023 Q4,Professional and business services,22673.0,-0.396837
+2024 Q1,Professional and business services,22652.3333,-0.091151
+2024 Q2,Professional and business services,22618.3333,-0.150095
+2024 Q3,Professional and business services,22551.0,-0.297694
+2024 Q4,Professional and business services,22505.6667,-0.201026
+2025 Q1,Professional and business services,22470.0,-0.158479
+2025 Q2,Professional and business services,22446.3333,-0.105326
+2025 Q3,Professional and business services,22379.0,-0.299975
+2025 Q4,Professional and business services,22366.0,-0.05809
+2026 Q1,Professional and business services,22420.0,0.241438
+2026 Q2,Professional and business services,22476.0,0.249777
+2026 Q3,Professional and business services,22512.0,0.160171
